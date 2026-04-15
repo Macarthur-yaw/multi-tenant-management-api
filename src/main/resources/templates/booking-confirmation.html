@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Confirmation</title>
+    <style>
+        body{margin:0;padding:0;font-family:Arial,sans-serif;background-color:#f4f4f4;}
+        a.button{background-color:#C7EA46;color:#fff;padding:12px 24px;text-decoration:none;border-radius:6px;display:inline-block;font-weight:bold;}
+        @media only screen and (max-width:620px){table.container{width:90% !important;}}
+    </style>
+</head>
+<body>
+<table width="100%" bgcolor="#f4f4f4"><tr><td align="center">
+    <table class="container" width="600" bgcolor="#ffffff" style="border-radius:8px;">
+        <tr><td style="padding:20px;text-align:center;background-color:#32CD32;color:#fff;border-top-left-radius:8px;border-top-right-radius:8px;">
+            <h1>Booking Confirmed!</h1>
+        </td></tr>
+        <tr><td style="padding:20px;color:#333;">
+            <p>Hello <strong th:text="${name}">User</strong>,</p>
+            <p>Your booking has been confirmed:</p>
+            <ul>
+                <li>Hotel: <span th:text="${hotelName}">Hotel Name</span></li>
+                <li>Check-in: <span th:text="${checkInDate}">Date</span></li>
+                <li>Check-out: <span th:text="${checkOutDate}">Date</span></li>
+                <li>Room Type: <span th:text="${roomType}">Room</span></li>
+                <li>Total Price: <span th:text="${totalPrice}">$0.00</span></li>
+            </ul>
+            <p>We look forward to welcoming you!</p>
+        </td></tr>
+        <tr><td style="padding:20px;text-align:center;font-size:12px;color:#777;">&copy; 2026 Hotel Management. All rights reserved.</td></tr>
+    </table>
+</td></tr></table>
+</body>
+</html>

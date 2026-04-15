@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Receipt</title>
+    <style>
+        body{margin:0;padding:0;font-family:Arial,sans-serif;background-color:#f4f4f4;}
+        table td{padding:8px 0;}
+        @media only screen and (max-width:620px){table.container{width:90% !important;}}
+    </style>
+</head>
+<body>
+<table width="100%" bgcolor="#f4f4f4"><tr><td align="center">
+    <table class="container" width="600" bgcolor="#ffffff" style="border-radius:8px;">
+        <tr><td style="padding:20px;text-align:center;background-color:#32CD32;color:#fff;border-top-left-radius:8px;border-top-right-radius:8px;">
+            <h1>Payment Receipt</h1>
+        </td></tr>
+        <tr><td style="padding:20px;color:#333;">
+            <p>Hello <strong th:text="${name}">User</strong>,</p>
+            <p>Thank you for your payment. Here are the details:</p>
+            <table width="100%">
+                <tr><td>Booking ID:</td><td th:text="${bookingId}">12345</td></tr>
+                <tr><td>Hotel:</td><td th:text="${hotelName}">Hotel Name</td></tr>
+                <tr><td>Check-in:</td><td th:text="${checkInDate}">Date</td></tr>
+                <tr><td>Check-out:</td><td th:text="${checkOutDate}">Date</td></tr>
+                <tr><td>Amount Paid:</td><td th:text="${amount}">$0.00</td></tr>
+                <tr><td>Payment Method:</td><td th:text="${paymentMethod}">Credit Card</td></tr>
+            </table>
+            <p>If you have questions, contact support.</p>
+        </td></tr>
+        <tr><td style="padding:20px;text-align:center;font-size:12px;color:#777;">&copy; 2026 Hotel Management. All rights reserved.</td></tr>
+    </table>
+</td></tr></table>
+</body>
+</html>
